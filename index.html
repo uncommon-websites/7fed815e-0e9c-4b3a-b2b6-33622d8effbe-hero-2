@@ -84,17 +84,20 @@
         }
     </style>
 </head>
-<body class="bg-white text-gray-900 font-sans">
+<body class="bg-[#F8FAFC] text-gray-900 font-sans relative overflow-x-hidden">
+    <!-- Background Blobs -->
+    <div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-blue-100/50 rounded-full blur-[120px] -z-10 pointer-events-none animate-fade-in"></div>
+    <div class="absolute top-[20%] left-[-10%] w-[400px] h-[400px] bg-indigo-100/40 rounded-full blur-[100px] -z-10 pointer-events-none animate-fade-in delay-300"></div>
 
     <!-- Navigation -->
-    <header class="w-full bg-white animate-fade-in delay-0">
+    <header class="w-full bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 animate-fade-in delay-0">
         <div class="max-w-[1440px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
             <!-- Left: Logo & Links -->
             <div class="flex items-center gap-12">
                 <!-- Logo -->
                 <a href="#" class="block group">
-                    <div class="w-10 h-10 bg-black flex items-center justify-center text-white transition-transform group-hover:scale-105 duration-300">
-                        <svg viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <div class="w-12 h-12 bg-gradient-to-br from-gray-900 to-blue-900 flex items-center justify-center text-white rounded-xl shadow-lg transition-all group-hover:scale-110 group-hover:rotate-3 duration-300">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
                             <path d="M21 12.5C21 12.5 18 12.5 16 10.5C14 8.5 14 5.5 14 5.5C14 5.5 12 5.5 10 7.5C8 9.5 8 12.5 8 12.5L3 17.5L5.5 20L10.5 15C10.5 15 13.5 15 15.5 13C17.5 11 17.5 8 17.5 8L21 12.5Z" />
                         </svg>
                     </div>
@@ -112,7 +115,7 @@
             <!-- Right: Actions -->
             <div class="flex items-center gap-6 text-[15px] font-medium">
                 <a href="#" class="hidden sm:block hover:text-gray-600 transition-colors">Log in</a>
-                <a href="#" class="bg-black text-white px-5 py-2.5 rounded hover:bg-gray-800 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-0.5">Apply for rotation</a>
+                <a href="#" class="bg-gray-900 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-black transition-all duration-300 hover:shadow-md active:scale-95">Apply for rotation</a>
             </div>
         </div>
     </header>
@@ -123,7 +126,7 @@
         <!-- Hero Text Section -->
         <div class="max-w-5xl">
             <h1 class="text-5xl sm:text-6xl lg:text-[5.5rem] font-medium leading-[1.05] tracking-tight text-gray-900 text-balance animate-fade-in-up delay-100">
-                Modernize the nation’s infrastructure through elite public service
+                Modernize the nation’s infrastructure through <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">elite public service</span>
             </h1>
             
             <p class="mt-8 text-lg sm:text-xl lg:text-2xl text-gray-500 leading-relaxed max-w-3xl text-pretty animate-fade-in-up delay-200">
@@ -131,10 +134,10 @@
             </p>
             
             <div class="mt-10 flex flex-wrap gap-4 animate-fade-in-up delay-300">
-                <a href="#" class="bg-[#2563EB] text-white px-7 py-3.5 rounded font-medium hover:bg-blue-700 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-0.5">
+                <a href="#" class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-lg font-semibold hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] transition-all duration-300 hover:-translate-y-1 active:scale-95 shadow-lg">
                     Contact sales
                 </a>
-                <a href="#" class="bg-white text-gray-900 border border-gray-200 px-7 py-3.5 rounded font-medium hover:bg-gray-50 hover:border-gray-300 transition-all duration-300">
+                <a href="#" class="bg-white/80 backdrop-blur-sm text-gray-900 border border-gray-200 px-8 py-4 rounded-lg font-semibold hover:bg-white hover:border-gray-300 transition-all duration-300 hover:shadow-md">
                     View agencies
                 </a>
             </div>
@@ -190,14 +193,26 @@
         </div>
 
         <!-- Hero Image -->
-        <div class="mt-16 relative w-full rounded-t-2xl overflow-hidden animate-scale-in delay-500">
-            <!-- Using placehold.co as requested for the image -->
-            <img src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/7fed815e-0e9c-4b3a-b2b6-33622d8effbe/hero-2-img-0-1771346448064.png" 
-                 alt="Person using fintech platform" 
-                 class="w-full h-auto object-cover min-h-[400px] lg:min-h-[600px] rounded-t-2xl shadow-2xl">
+        <div class="mt-16 relative w-full rounded-2xl overflow-hidden animate-scale-in delay-500 border border-gray-200/50 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.15)] group">
+            <img src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/7fed815e-0e9c-4b3a-b2b6-33622d8effbe/hero-2-img-0-1771346564499.png" 
+                 alt="Modern infrastructure engineering" 
+                 class="w-full h-auto object-cover min-h-[400px] lg:min-h-[600px] transition-transform duration-700 group-hover:scale-105">
             
-            <!-- Decorative gradient overlay to match the warm tone of the original -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent pointer-events-none"></div>
+            <!-- Decorative gradient overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+            
+            <!-- Floating Badge -->
+            <div class="absolute bottom-8 left-8 bg-white/90 backdrop-blur-md p-4 rounded-xl shadow-xl border border-white/20 hidden md:flex items-center gap-4 animate-fade-in delay-700">
+                <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04a11.357 11.357 0 00-1.026 5.405c0 5.121 3.403 9.447 8.105 10.803A11.969 11.969 0 0012 21.23a11.969 11.969 0 004.513-1.042c4.702-1.356 8.105-5.682 8.105-10.803a11.357 11.357 0 00-1.026-5.405z" />
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-gray-900">White House Backed</p>
+                    <p class="text-xs text-gray-500">Official engineering rotation</p>
+                </div>
+            </div>
         </div>
 
     </main>
